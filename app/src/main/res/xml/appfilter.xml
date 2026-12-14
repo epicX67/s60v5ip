@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <item component="ComponentInfo{com.android.dialer/com.android.dialer.app.DialtactsActivity}" drawable="ic_s60_phone" />
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="ic_s60_phone" />
+
+
+    <!--  Launchers  -->
+    <item component="ComponentInfo{is.shortcut/com.voxel.launcher3.Launcher}" drawable="ic_s60_launcher_settings"/>
+    <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_s60_launcher_settings"/>
+    <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.preferences.SettingsActivity}" drawable="ic_s60_launcher_settings"/>
+    <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.preferences.SettingsActivity}" drawable="ic_s60_launcher_settings"/>
+    <item component="ComponentInfo{com.launcher.s.plus/com.splus.launcher.Launcher}" drawable="ic_s60_launcher_settings"/>
+    <!--  Settings  -->
+    <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_s60_settings"/>
+    <!--  Calendar  -->
+    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_s60_calender"/>
+    <item component="ComponentInfo{com.samsung.android.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_s60_calender"/>
+    <item component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" drawable="ic_s60_calender"/>
+    <!--  Browser  -->
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{com.android.chrome/com.android.chrome.Main}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{org.lineageos.jelly/org.lineageos.jelly.MainActivity}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.gecko.BrowserApp}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.App}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{org.mozilla.firefox_beta/org.mozilla.firefox_beta.App}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{org.mozilla.fennec_aurora/org.mozilla.fennec_aurora.App}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{org.mozilla.fenix/org.mozilla.fenix.HomeActivity}" drawable="ic_s60_internet"/>
+    <item component="ComponentInfo{com.opera.browser/com.opera.Opera}" drawable="ic_s60_opera"/>
+    <item component="ComponentInfo{com.opera.touch/com.opera.touch.MainActivity}" drawable="ic_s60_opera"/>
+    <!--  Clock  -->
+    <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage}" drawable="ic_s60_clock"/>
+    <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_s60_clock"/>
+    <item component="ComponentInfo{com.android.alarmclock/com.android.alarmclock.AlarmClock}" drawable="ic_s60_clock"/>
+    <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage}" drawable="ic_s60_clock"/>
+    <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_s60_clock"/>
+    <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_s60_clock"/>
+    <!--  Camera  -->
+    <item component="ComponentInfo{com.android.camera2/com.android.camera.CameraActivity}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{com.android.camera2/com.android.camera.CameraLauncher}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{org.codeaurora.snapcam/com.google.android.apps.camera.legacy.app.activity.main.CameraActivity}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{org.codeaurora.snapcam/com.android.camera.CameraLauncher}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{com.sec.android.app.camera/com.sec.android.app.camera.Camera}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{com.hmdglobal.camera2/com.android.camera.CameraLauncher}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraLauncher}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{com.flavionet.android.cinema.pro/com.flavionet.android.cinema.pro.Main}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{org.cyanogenmod.snap/com.android.camera.CameraLauncher}" drawable="ic_s60_camera"/>
+    <item component="ComponentInfo{com.motorola.camera3/com.motorola.camera.Camera}" drawable="ic_s60_camera"/>
+    <!--  Gallery  -->
+    <item component="ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity}" drawable="ic_s60_gallery"/>
+    <item component="ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery3d.app.GalleryActivity}" drawable="ic_s60_gallery"/>
+    <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="ic_s60_gallery"/>
+    <item component="ComponentInfo{org.codeaurora.gallery/com.android.gallery3d.app.GalleryActivity}" drawable="ic_s60_gallery"/>
+    <!--  Calculator  -->
+    <item component="ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator}" drawable="ic_s60_calculator"/>
+    <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="ic_s60_calculator"/>
+    <!--  SMS/MMS  -->
+    <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer}" drawable="ic_s60_messages"/>
+    <item component="ComponentInfo{com.android.mms/com.android.mms.ui.ConversationList}" drawable="ic_s60_messages"/>
+    <item component="ComponentInfo{com.motorola.blur.conversations/com.motorola.blur.conversations.ui.ConversationList}" drawable="ic_s60_messages"/>
+    <item component="ComponentInfo{com.motorola.blur.messaging/com.motorola.blur.messaging.MessagingActivity}" drawable="ic_s60_messages"/>
+    <item component="ComponentInfo{com.sonyericsson.conversations/com.sonyericsson.conversations.ui.ConversationListActivity}" drawable="ic_s60_messages"/>
+    <item component="ComponentInfo{com.android.mms/com.android.mms.ui.ConversationComposer}" drawable="ic_s60_messages"/>
+    <item component="ComponentInfo{com.android.mms/com.android.mms.ui.MessageTabActivity}" drawable="ic_s60_messages"/>
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}" drawable="ic_s60_messages"/>
+    <!--  Phone  -->
+    <item component="ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsCallLogActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.CallLogActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.CallLogActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsRecentCallsListActivity}" drawable="ic_s60_contacts"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.CallDialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.RecentCallsLauncherActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.contacts/com.oppo.contacts.OppoDialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.contacts/com.sec.android.app.contacts.DialerEntryActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.DialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.TwelveKeyDialer}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PCUDialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.htcdialer/com.android.htcdialer.Dialer}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.sec.android.app.dialertab/com.sec.android.app.dialertab.DialerTabActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.sonyericsson.android.socialphonebook/com.sonyericsson.android.socialphonebook.DialerEntryActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.DialtactsContactsEntryActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.RecentCallsListActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.firewall.PhoneFireWall}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.LaunchCallInterface}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.Settings}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.LaunchRecentCallsActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.DialtactsCallLogActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.DialerSClass}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.android.phone/com.android.phone.TwDialer}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.DialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.activities.CallLogActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.android.dialer.DialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.android.dialer.CallDetailActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.apps.dialer.calllog.GoogleCallDetailActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.android.dialer.activities.CallLogActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.calllog.GoogleCallDetailActiviy}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.android.dialer.app.CallDetailActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.android.dialer.app.DialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.apps.dialer.extensions.GoogleDialtactsActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.RecentCallsListActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.android.dialer.RecentCallsListActivity}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.google.android.dialer/com.android.contacts.common.dialog.CallSubjectDialog}" drawable="ic_s60_call_log"/>
+    <item component="ComponentInfo{com.android.htccontacts/com.android.htccontacts.DialerTabActivity}" drawable="ic_s60_phone"/>
+    <item component="ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_s60_contacts"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_s60_contacts"/>
+    <!--  Contacts  -->
+    <item component="ComponentInfo{com.samsung.android.contacts/com.samsung.android.contacts.contactslist.PeopleActivity}" drawable="ic_s60_contacts"/>
+    <!--  Voice Mail  -->
+    <item component="ComponentInfo{com.android.mms/com.android.mms.ui.VoiceMailTabActivity}" drawable="ic_s60_voicemail"/>
+    <item component="ComponentInfo{com.coremobility.app.vnotes/com.coremobility.app.vnotes.CM_VnoteInbox}" drawable="ic_s60_voicemail"/>
+    <item component="ComponentInfo{com.motorola.vvm/com.motorola.vvm.ui.VvmMainActivity}" drawable="ic_s60_voicemail"/>
+    <item component="ComponentInfo{com.samsung.vvmapp/com.samsung.vvmapp.VVMApplication}" drawable="ic_s60_voicemail"/>
+    <item component="ComponentInfo{com.tmobile.vvm.application/com.tmobile.vvm.application.activity.setup.WelcomeActivity}" drawable="ic_s60_voicemail"/>
+    <!--  Gmail, email  -->
+    <item component="ComponentInfo{com.samsung.android.email.provider/com.samsung.android.email.ui.activity.MessageListXL}" drawable="ic_s60_email"/>
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="ic_s60_outlook"/>
+    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}" drawable="ic_s60_gmail"/>
+    <item component="ComponentInfo{com.lonelycatgames.PM/com.lonelycatgames.PM.Fragment.AccountListFragment$AccountListActivity}" drawable="ic_s60_email"/>
+    <!--  Notes  -->
+    <item component="ComponentInfo{com.automattic.simplenote/com.automattic.simplenote.NotesActivity}" drawable="ic_s60_notes"/>
+    <item component="ComponentInfo{com.google.android.keep/com.google.android.keep.activities.BrowseActivity}" drawable="ic_s60_notes_multimedia"/>
+    <item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity}" drawable="ic_s60_onenote"/>
+    <!--  youtube  -->
+    <item component="ComponentInfo{com.google.android.youtube/com.google.android.apps.youtube.app.application.Shell$HomeActivity}" drawable="ic_s60_youtube"/>
+    <item component="ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}" drawable="ic_s60_youtube"/>
+    <!--  Music  -->
+    <item component="ComponentInfo{com.google.android.music/com.android.music.activitymanagement.TopLevelActivity}" drawable="ic_s60_musicplayer"/>
+    <item component="ComponentInfo{com.sec.android.app.music/com.sec.android.app.music.common.activity.MusicMainActivity}" drawable="ic_s60_musicplayer"/>
+    <item component="ComponentInfo{com.tbig.playerpro/com.tbig.playerpro.BrowsingActivity}" drawable="ic_s60_musicplayer"/>
+    <item component="ComponentInfo{com.musicplayer.playermusic/com.musicplayer.playermusic.activities.SplashActivity}" drawable="ic_s60_musicplayer"/>
+    <item component="ComponentInfo{com.sonyericsson.music/com.sonyericsson.music.MusicActivity}" drawable="ic_s60_musicplayer"/>
+
+    <item component="ComponentInfo{com.apple.android.music.classical/com.apple.android.music.classical.app.features.launcherscreen.ui.LauncherActivity}" drawable="ic_s60_applemusic"/>
+    <item component="ComponentInfo{com.apple.android.music/.onboarding.activities.SplashActivity}" drawable="ic_s60_applemusic"/>
+    <item component="ComponentInfo{com.apple.android.music/com.apple.android.music.common.MainActivity}" drawable="ic_s60_applemusic"/>
+    <item component="ComponentInfo{com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity}" drawable="ic_s60_applemusic"/>
+    <item component="ComponentInfo{com.spotify.kids/com.spotify.kids.app.MainActivity}" drawable="ic_s60_spotify"/>
+    <item component="ComponentInfo{com.spotify.lite/com.spotify.lite.features.launcher.LauncherActivity}" drawable="ic_s60_spotify"/>
+    <item component="ComponentInfo{com.spotify.lite/com.spotify.litenavigation.launcher.LauncherActivity}" drawable="ic_s60_spotify"/>
+    <item component="ComponentInfo{com.spotify.music/com.spotify.login.loginflowimpl.LoginActivity}" drawable="ic_s60_spotify"/>
+    <item component="ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}" drawable="ic_s60_spotify"/>
+    <item component="ComponentInfo{com.spotify.music/com.spotify.music.main.MainScreenActivity}" drawable="ic_s60_spotify"/>
+
+    <!--  Dict && Translate -->
+    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}" drawable="ic_s60_dictionary"/>
+
+    <!--  Voice recorders  -->
+    <item component="ComponentInfo{com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity}" drawable="ic_s60_voicemail"/>
+    <item component="ComponentInfo{com.lge.voicerecorder/com.lge.voicerecorder.VoiceRecorder}" drawable="ic_s60_audio_recorder"/>
+    <item component="ComponentInfo{com.sec.android.app.voicerecorder/com.sec.android.app.voicerecorder.VoiceRecorderMainActivity}" drawable="ic_s60_audio_recorder"/>
+    <item component="ComponentInfo{com.htc.soundrecorder/com.htc.soundrecorder.SoundRecorderBG}" drawable="ic_s60_audio_recorder"/>
+    <item component="ComponentInfo{com.motorola.audiorecorder/com.motorola.audiorecorder.ui.main.MainActivity}" drawable="ic_s60_audio_recorder"/>
+    <!--  Podcasts  -->
+    <item component="ComponentInfo{com.laughable/com.laughable.view.activities.HomeScreenActivity}" drawable="ic_s60_audio_recorder"/>
+    <item component="ComponentInfo{de.danoeh.antennapod/de.danoeh.antennapod.activity.SplashActivity}" drawable="ic_s60_audio_recorder"/>
+    <!--  File Managers  -->
+    <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{com.motorola.filemanager/com.motorola.filemanager.FileManagerActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{org.openintents.filemanager/org.openintents.filemanager.FileManagerActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{com.android.fileexplorer/com.android.fileexplorer.FileExplorerTabActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{com.mars.miuifilemanager/com.mars.miuifilemanager.ui.FileExplorerTabActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{com.cyanogenmod.filemanager/com.cyanogenmod.filemanager.activities.NavigationActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{org.openintents.cmfilemanager/org.openintents.cmfilemanager.FileManagerActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity}" drawable="ic_s60_file_manager"/>
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_s60_downloads"/>
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.Launcher}" drawable="ic_s60_downloads"/>
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_s60_downloads"/>
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_s60_downloads"/>
+    <!--  Google Drive  -->
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_s60_gdrive"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_s60_gdoc"/>
+    <item component="ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}" drawable="ic_s60_file_manager"/>
+    <!--  FM Radio  -->
+    <item component="ComponentInfo{com.evenwell.fmradio/com.evenwell.fmradio.FMRadioActivity}" drawable="ic_s60_fmradio"/>
+    <item component="ComponentInfo{com.motorola.fmplayer/com.motorola.fmplayer.ChangeThemeActivity}" drawable="ic_s60_fmradio"/>
+    <item component="ComponentInfo{com.motorola.fmplayer/com.motorola.fmplayer.FMMainActivity}" drawable="ic_s60_fmradio"/>
+    <item component="ComponentInfo{com.motorola.fmplayer/com.motorola.fmplayer.FMPlayer}" drawable="ic_s60_fmradio"/>
+    <!--  Book Readers  -->
+    <item component="ComponentInfo{com.google.android.apps.books/com.google.android.apps.play.books.app.BooksActivity}" drawable="ic_s60_notes_alt"/>
+    <!--  Google Search  -->
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.queryentry.QueryEntryActivity}" drawable="ic_s60_audio_recorder"/>
+<!--    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.searchnow.SearchNowActivity}" drawable="search"/>-->
+<!--    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}" drawable="search"/>-->
+<!--    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline}" drawable="weather"/>-->
+    <!--  Maps  -->
+    <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}" drawable="ic_s60_maps"/>
+    <item component="ComponentInfo{com.mapswithme.maps.pro/com.mapswithme.maps.SplashActivity}" drawable="ic_s60_maps"/>
+    <item component="ComponentInfo{com.circlegate.tt.transit.android/com.circlegate.tt.transit.android.activity.MainActivity}" drawable="ic_s60_maps"/>
+    <item component="ComponentInfo{com.citymapper.app.release/com.citymapper.app.MainActivity}" drawable="ic_s60_maps"/>
+    <!--  WhatsApp  -->
+<!--    <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="whatsapp"/>-->
+    <!--  Video Player  -->
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.honeycomb.VideosActivity}" drawable="ic_s60_mediaplayer"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.EntryPoint}" drawable="ic_s60_mediaplayer"/>
+    <item component="ComponentInfo{devian.tubemate.home/devian.tubemate.home.Main}" drawable="ic_s60_mediaplayer"/>
+    <!--  Etc  -->
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain}" drawable="ic_s60_siminfo"/>
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivity}" drawable="ic_s60_siminfo"/>
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkLauncherListActivity}" drawable="ic_s60_siminfo"/>
+
+
+    <!-- Playstore -->
+    <item component="ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}" drawable="ic_s60_playstore"/>
+    <item component="ComponentInfo{com.android.vending/com.google.android.finsky.activities.PlayLauncherActivity}" drawable="ic_s60_playstore"/>
+    <item component="ComponentInfo{com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity}" drawable="ic_s60_playstore"/>
+
+    <!-- Translate -->
+    <item component="ComponentInfo{com.google.android.apps.translate/.TranslateActivity}" drawable="ic_s60_translate"/>
+    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity}" drawable="ic_s60_translate"/>
+    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}" drawable="ic_s60_translate"/>
+
+    <!-- Meet -->
+    <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivitySecondLauncher}" drawable="ic_s60_google_meet"/>
+    <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}" drawable="ic_s60_google_meet"/>
+    <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_meet"/>
+
+    <!-- Google Files -->
+    <item component="ComponentInfo{com.google.android.apps.nbu.files/.home.HomeActivity}" drawable="ic_s60_google_files"/>
+    <item component="ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}" drawable="ic_s60_google_files"/>
+
+    <!-- Google Home -->
+    <item component="ComponentInfo{com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity}" drawable="ic_s60_google_home"/>
+    <item component="ComponentInfo{com.google.android.apps.chromecast.app/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_home"/>
+
+    <!-- Google ClassRoom -->
+    <item component="ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.application.LauncherActivity}" drawable="ic_s60_classroom"/>
+    <item component="ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.application.launcher.LauncherActivity}" drawable="ic_s60_classroom"/>
+    <item component="ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.classroomflutter.MainActivity}" drawable="ic_s60_classroom"/>
+    <item component="ComponentInfo{com.google.android.apps.classroom/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_classroom"/>
+
+    <!-- Google Docs -->
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.DocumentOpenerActivityProxy}" drawable="ic_s60_gdoc"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_s60_gdoc"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity}" drawable="ic_s60_gdoc"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixEditorActivity}" drawable="ic_s60_gdoc"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_gdoc"/>
+
+    <!-- Google Sheets -->
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.DocumentOpenerActivityProxy}" drawable="ic_s60_google_sheets"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_s60_google_sheets"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity}" drawable="ic_s60_google_sheets"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixEditorActivity}" drawable="ic_s60_google_sheets"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_sheets"/>
+
+    <!-- Google Slides -->
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_s60_google_slides"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.editors.punch.PunchActivity}" drawable="ic_s60_google_slides"/>
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.slides/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_slides"/>
+
+    <!-- Google Drive -->
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.HomeScreenActivity}" drawable="ic_s60_gdrive"/>
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.MainProxyActivity}" drawable="ic_s60_gdrive"/>
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_s60_gdrive"/>
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_gdrive"/>
+
+    <!-- Google Chat -->
+    <item component="ComponentInfo{com.google.android.apps.dynamite/com.google.android.apps.dynamite.startup.StartUpActivity}" drawable="ic_s60_google_chat"/>
+    <item component="ComponentInfo{com.google.android.apps.dynamite/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_chat"/>
+
+    <!-- Google Wallet -->
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}" drawable="ic_s60_google_wallet"/>
+    <item component="ComponentInfo{com.google.android.apps.gmoney/com.google.android.apps.wallet.entrypoint.WalletRootActivity}" drawable="ic_s60_google_wallet"/>
+
+    <!-- Google Pay -->
+    <item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity}" drawable="ic_s60_google_pay"/>
+    <item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity}" drawable="ic_s60_google_pay"/>
+    <item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.MainActivity}" drawable="ic_s60_google_pay"/>
+<!--    <item component="ComponentInfo{com.google.android.apps.nbu.paisa.merchant/com.google.android.apps.nbu.paisa.merchant.launcher.MerchantLauncherActivity}" drawable="ic_s60_google_pay_for_business"/>-->
+<!--    <item component="ComponentInfo{com.google.android.apps.nbu.paisa.merchant/com.google.nbu.paisa.flutter.manzana.app.LauncherActivity}" drawable="ic_s60_google_pay_for_business"/>-->
+
+    <!-- Google One -->
+    <item component="ComponentInfo{com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity}" drawable="ic_s60_google_one"/>
+    <item component="ComponentInfo{com.google.android.apps.subscriptions.red/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_one"/>
+
+    <item component="ComponentInfo{com.gbox.com.google.android.googlequicksearchbox/com.gbox.app.LaunchAppActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.apps.searchlite/com.google.android.apps.searchlite.ui.SearchActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.apps.searchlite/com.google.android.googlequicksearchbox.SearchActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.settingsui.VoiceSearchPreferences}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.settings.deeplink.AliasAssistantSettingsGatewayActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.settingsui.SettingsActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.voicesearch.greco3.languagepack.InstallActivity}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.google.android.launcher/com.google.android.launcher.StubApp}" drawable="ic_s60_google"/>
+    <item component="ComponentInfo{com.sd.onestepapp/com.sd.onestepapp.GoogleActivity}" drawable="ic_s60_google"/>
+
+    <!-- Google Gemini -->
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.voice.robin.launcher.RobinEntryPointActivity}" drawable="ic_s60_google_gemini"/>
+    <item component="ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}" drawable="ic_s60_google_gemini"/>
+
+    <!-- Google Authenticator -->
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_s60_google_authenticator"/>
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity}" drawable="ic_s60_google_authenticator"/>
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_authenticator"/>
+
+
+    <!-- Google Fit -->
+    <item component="ComponentInfo{com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity}" drawable="ic_s60_google_fit"/>
+    <item component="ComponentInfo{com.google.android.apps.fitness/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_fit"/>
+
+    <!-- Google News -->
+    <item component="ComponentInfo{com.google.android.apps.magazines/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_newsstand"/>
+    <item component="ComponentInfo{com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity}" drawable="ic_s60_google_newsstand"/>
+
+    <!-- Google Play Books -->
+    <item component="ComponentInfo{com.google.android.apps.books/com.google.android.apps.books.app.BooksActivity}" drawable="ic_s60_google_play_books"/>
+    <item component="ComponentInfo{com.google.android.apps.books/com.google.android.apps.books.app.HomeActivity}" drawable="ic_s60_google_play_books"/>
+    <item component="ComponentInfo{com.google.android.apps.books/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_play_books"/>
+    <item component="ComponentInfo{com.google.android.apps.books/tgo.ngo.mockgps.ui.LauncherActivity}" drawable="ic_s60_google_play_books"/>
+
+    <!-- Google Play Games -->
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.apps.play.games.features.gamefolder.appdrawer.GameFolderAppDrawerActivity}" drawable="ic_s60_google_play_games"/>
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}" drawable="ic_s60_google_play_games"/>
+
+    <!-- Google TV -->
+<!--    <item component="ComponentInfo{com.google.android.tv.remote/com.google.android.tv.remote.RemoteActivity}" drawable="ic_s60_android_tv"/>-->
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.videos.activity.HomeActivity}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.videos.activity.LauncherActivity}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.EntryPointGtv/com.google.android.videos.GoogleTvEntryPoint}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.EntryPointGtv}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.froyo.VideosActivity}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.honeycomb.VideosActivity}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.phone.VideosActivity}" drawable="ic_s60_google_tv"/>
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.tablet.VideosActivity}" drawable="ic_s60_google_tv"/>
+
+    <!-- Google Task -->
+    <item component="ComponentInfo{com.google.android.apps.tasks/com.google.android.apps.tasks.ui.TaskListsActivity}" drawable="ic_s60_google_tasks"/>
+    <item component="ComponentInfo{com.google.android.apps.tasks/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_tasks"/>
+
+    <!-- Google Find my device -->
+    <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.LicenseActivity}" drawable="ic_s60_google_find_device"/>
+    <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.MainActivity}" drawable="ic_s60_google_find_device"/>
+    <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}" drawable="ic_s60_google_find_device"/>
+
+    <!-- Google Recorder -->
+    <item component="ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.LauncherActivity}" drawable="ic_s60_google_recorder"/>
+    <item component="ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity}" drawable="ic_s60_google_recorder"/>
+
+    <!-- Google Earth -->
+    <item component="ComponentInfo{com.google.earth.kbinstaller/com.kb.tool.gamemerge.MainActivity}" drawable="ic_s60_google_earth"/>
+    <item component="ComponentInfo{com.google.earth/com.google.android.apps.earth.EarthActivity}" drawable="ic_s60_google_earth"/>
+    <item component="ComponentInfo{com.google.earth/com.google.android.apps.earth.flutter.EarthFlutterActivity}" drawable="ic_s60_google_earth"/>
+    <item component="ComponentInfo{com.google.earth/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_google_earth"/>
+    <item component="ComponentInfo{com.google.earth/com.google.earth.EarthActivity}" drawable="ic_s60_google_earth"/>
+    <item component="ComponentInfo{com.google.earth/com.google.earth.MainActivity}" drawable="ic_s60_google_earth"/>
+
+    <!-- Android Auto -->
+    <item component="ComponentInfo{com.google.android.projection.gearhead.phonescreen/com.google.android.projection.gearhead.phonescreen.ShortcutActivity}" drawable="ic_s60_androidauto"/>
+    <item component="ComponentInfo{com.google.android.projection.gearhead/com.google.android.gearhead.vanagon.VnLaunchPadActivity}" drawable="ic_s60_androidauto"/>
+    <item component="ComponentInfo{com.google.android.projection.gearhead/com.google.android.projection.gearhead.companion.AndroidAutoActivity}" drawable="ic_s60_androidauto"/>
+    <item component="ComponentInfo{com.google.android.projection.gearhead/com.google.android.projection.gearhead.companion.SplashScreenActivity}" drawable="ic_s60_androidauto"/>
+
+    <!-- Banking -->
+    <item component="ComponentInfo{com.sbi.SBIFreedomPlus/com.sbi.SBIFreedomPlus.MainActivity}" drawable="ic_s60_yono_sbi"/>
+    <item component="ComponentInfo{com.sbi.SBIFreedomPlus/com.sbi.SBIFreedomPlus.SBIYonoLite}" drawable="ic_s60_yono_sbi"/>
+    <item component="ComponentInfo{com.sbi.SBIFreedomPlus/com.sbi.SBIFreedomPlus.sbunifiedcug}" drawable="ic_s60_yono_sbi"/>
+    <item component="ComponentInfo{com.sbi.lotusintouch/com.sbi.lotusintouch.MainActivity}" drawable="ic_s60_yono_sbi"/>
+    <item component="ComponentInfo{com.sbi.lotusintouch/com.sbi.yono.MainActivity}" drawable="ic_s60_yono_sbi"/>
+
+    <item component="ComponentInfo{com.app.hdfc/com.app.hdfc.MainActivity}" drawable="ic_s60_hdfc_bank"/>
+    <item component="ComponentInfo{com.hsl.investright/com.hdfcsec.trade.MainActivity}" drawable="ic_s60_hdfc_bank"/>
+    <item component="ComponentInfo{com.snapwork.hdfc/com.hdfc.retail.netbanking.HDFCBank}" drawable="ic_s60_hdfc_bank"/>
+    <item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.HDFCBank}" drawable="ic_s60_hdfc_bank"/>
+    <item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.SplashActivity}" drawable="ic_s60_hdfc_bank"/>
+    <item component="ComponentInfo{com.snapwork.hdfcsec/com.snapwork.hdfcsec.HDFCActivity}" drawable="ic_s60_hdfc_bank"/>
+
+    <item component="ComponentInfo{com.csam.icici.bank.imobile/com.csam.icici.bank.imobile.ICICIActivity}" drawable="ic_s60_icici_bank"/>
+    <item component="ComponentInfo{com.csam.icici.bank.imobile/com.csam.icici.bank.imobile.IMOBILE}" drawable="ic_s60_icici_bank"/>
+    <item component="ComponentInfo{com.csam.icici.bank.imobile/com.icici.v3.activation.presentation.welcome.activity.WelcomeActivity}" drawable="ic_s60_icici_bank"/>
+
+    <item component="ComponentInfo{com.axis.mobile/com.axis.mobile.MainActivity}" drawable="ic_s60_axismobile"/>
+    <item component="ComponentInfo{com.axisbank.cbdc/org.npci.token.MainActivity}" drawable="ic_s60_axismobile"/>
+
+    <item component="ComponentInfo{com.unionbankph.online/com.unionbankph.online.app.splash.SplashActivity}" drawable="ic_s60_unionbank"/>
+
+    <item component="ComponentInfo{com.canarabank.mobility/com.canarabank.mobility.MainActivity}" drawable="ic_s60_canarabank"/>
+
+    <item component="ComponentInfo{com.bankofbaroda.mconnect/com.bankofbaroda.mconnect.BobSplashActivity}" drawable="ic_s60_bank_of_baroda"/>
+    <item component="ComponentInfo{com.bankofbaroda.mconnect/com.bankofbaroda.mconnect.activities.SplashActivity}" drawable="ic_s60_bank_of_baroda"/>
+    <item component="ComponentInfo{com.bankofbaroda.upi/com.bankofbaroda.upi.MainActivity}" drawable="ic_s60_bank_of_baroda"/>
+
+    <item component="ComponentInfo{com.fedmobile/in.co.federalbank.federalbank.SplashScreenActivity}" drawable="ic_s60_federal_bank"/>
+    <item component="ComponentInfo{in.co.federalbank.mpassbook/in.co.federalbank.mpassbook.MainActivity}" drawable="ic_s60_federal_bank"/>
+
+    <item component="ComponentInfo{com.fiserv.IDFCMerchantServices/com.idfcfirstbank.optimus.MainActivity}" drawable="ic_s60_idfc_first_bank"/>
+    <item component="ComponentInfo{com.idfcfirstbank.optimus/com.idfcfirstbank.optimus.MainActivity}" drawable="ic_s60_idfc_first_bank"/>
+
+    <item component="ComponentInfo{com.kotak.bank.mobile/com.kotak.bank.mobile.MainActivityKotak}" drawable="ic_s60_kotak_bank"/>
+    <item component="ComponentInfo{com.kotak.bank.mobile/com.kotak.bank.mobile.MainActivityPrivy}" drawable="ic_s60_kotak_bank"/>
+    <item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivityDaylight}" drawable="ic_s60_kotak_bank"/>
+    <item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivityHaze}" drawable="ic_s60_kotak_bank"/>
+    <item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivityKotakOld}" drawable="ic_s60_kotak_bank"/>
+    <item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivitySuper811}" drawable="ic_s60_kotak_bank"/>
+    <item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivity}" drawable="ic_s60_kotak_bank"/>
+    <item component="ComponentInfo{com.msf.kbank.mobile/com.msf.kmb.mobile.init.NewSplashScreen}" drawable="ic_s60_kotak_bank"/>
+
+    <item component="ComponentInfo{com.Version1/com.Version1.MainActivity}" drawable="ic_s60_pnb_one"/>
+    <item component="ComponentInfo{com.Version1/com.Version1.Version1}" drawable="ic_s60_pnb_one"/>
+
+
+    <!-- Authenticator -->
+    <item component="ComponentInfo{com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity}" drawable="ic_s60_microsoft_authenticator"/>
+    <item component="ComponentInfo{com.azure.authenticator/com.azure.authenticator.ui.MainActivity}" drawable="ic_s60_microsoft_authenticator"/>
+
+    <item component="ComponentInfo{com.okta.android.auth/com.okta.android.auth.activity.SplashActivity}" drawable="ic_s60_okta"/>
+    <item component="ComponentInfo{com.okta.android.mobile.oktamobile/com.okta.android.mobile.oktamobile.ui.login.SplashActivity}" drawable="ic_s60_okta"/>
+
+    <item component="ComponentInfo{com.duosecurity.duomobile/com.duosecurity.duomobile.account_list.AccountListActivity}" drawable="ic_s60_duomobile"/>
+    <item component="ComponentInfo{com.duosecurity.duomobile/com.duosecurity.duomobile.screens.AccountListActivity}" drawable="ic_s60_duomobile"/>
+
+    <!-- FDroid -->
+    <item component="ComponentInfo{org.fdroid.basic/org.fdroid.IconActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.basic/org.fdroid.IconCalculatorActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.basic/org.fdroid.MainActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.basic/org.fdroid.fdroid.views.main.MainActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.fdroid.debug/org.fdroid.MainActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.fdroid.debug/org.fdroid.fdroid.views.main.MainActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.fdroid/org.fdroid.IconActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.fdroid/org.fdroid.IconCalculatorActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.fdroid/org.fdroid.MainActivity}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.fdroid/org.fdroid.fdroid.FDroid}" drawable="ic_s60_fdroid"/>
+    <item component="ComponentInfo{org.fdroid.fdroid/org.fdroid.fdroid.views.main.MainActivity}" drawable="ic_s60_fdroid"/>
+
+    <!-- Browser -->
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchActivity}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlack}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlue}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGold}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGreen}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherPink}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherPurple}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherSilhoutte}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.onboarding.ui.OnboardingActivity}" drawable="ic_s60_duckduckgo"/>
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.mobile.android.activity.DuckDuckGo}" drawable="ic_s60_duckduckgo"/>
+
+    <item component="ComponentInfo{com.brave.browser/com.google.android.apps.chrome.Main}" drawable="ic_s60_brave"/>
+<!--    <item component="ComponentInfo{com.brave.browser_beta/com.google.android.apps.chrome.Main}" drawable="ic_s60_brave_beta"/>-->
+<!--    <item component="ComponentInfo{com.brave.browser_nightly/com.google.android.apps.chrome.Main}" drawable="ic_s60_brave_nightly"/>-->
+
+
+    <!-- Github -->
+    <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="ic_s60_github"/>
+    <item component="ComponentInfo{com.github.android/com.github.android.main.MainActivity}" drawable="ic_s60_github"/>
+    <item component="ComponentInfo{com.github.android/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_github"/>
+
+    <!-- Adobe Reader -->
+    <item component="ComponentInfo{com.adobe.reader/com.adobe.reader.AdobeReader}" drawable="ic_s60_adobe_acrobat"/>
+    <item component="ComponentInfo{com.adobe.reader/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_adobe_acrobat"/>
+
+    <!-- VLC -->
+    <item component="ComponentInfo{org.videolan.vlc.betav7neon/org.videolan.vlc.betav7neon.gui.MainActivity}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc.debug/org.videolan.vlc.StartActivity}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc/.StartActivity}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc/com.google.android.youtube.app.honeycomb.Shell}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.StartActivity}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.MainActivity}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.SendCrashActivity}" drawable="ic_s60_vlc"/>
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.tv.MainTvActivity}" drawable="ic_s60_vlc"/>
+
+    <!-- MX Player -->
+    <item component="ComponentInfo{com.mxtech.videoplayer.ad/com.mxtech.videoplayer.ActivityMediaList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ad/com.mxtech.videoplayer.ad.ActivityMediaList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ad/com.mxtech.videoplayer.ad.ActivityVideoList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ad/com.mxtech.videoplayer.ad.ActivityWelcomeMX}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ad/com.mxtech.videoplayer.ad.MainActivity}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ad/com.mxtech.videoplayer.pro.ActivityMediaList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ad/com.mxtech.videoplayer.pro.ActivityWelcomeMX}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ae/com.mxtech.videoplayer.ad.ActivityWelcomeMX}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.ae/com.mxtech.videoplayer.ae.ActivityWelcomeMX}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.beta/com.mxtech.videoplayer.ad.ActivityWelcomeMX}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.online/com.mxtech.videoplayer.ad.ActivityWelcomeMX}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.pro/com.duapps.ad.VdAd}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.pro/com.feng.ym.ad.YMLoginActivity}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.pro/com.mxtech.videoplayer.ActivityMediaList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.pro/com.mxtech.videoplayer.ActivityVideoList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.pro/com.mxtech.videoplayer.ad.ActivityMediaList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.pro/com.mxtech.videoplayer.pro.ActivityMediaList}" drawable="ic_s60_mx"/>
+    <item component="ComponentInfo{com.mxtech.videoplayer.pro/com.mxtech.videoplayer.pro.ActivityWelcomeMX}" drawable="ic_s60_mx"/>
+
+    <!-- Secure Folder -->
+    <item component="ComponentInfo{com.motorola.securevault/com.motorola.securevault.MainActivityLauncher}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.samsung.knox.securefolder/com.samsung.knox.securefolder.launcher.view.LauncherActivity}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.samsung.knox.securefolder/com.samsung.knox.securefolder.presentation.switcher.SecureFolderShortcutActivity}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.samsung.knox.securefolder/com.samsung.knox.securefolder.presentation.switcher.view.SecureFolderShortcutActivity}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.samsung.knox.securefolder/com.samsung.knox.securefolder.provisioning.switcher.view.SwitchActivity}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.samsung.knox.securefolder/com.samsung.knox.securefolder.switcher.SecureFolderShortcutActivity}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.samsung.knox.securefolder/com.samsung.knox.settings.securefolder.view.activity.AboutActivity}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.samsung.knox.securefolder/com.samsung.knox.settings.securefolder.view.activity.SecureFolderMainSettingActivity}" drawable="ic_s60_folder_secure"/>
+    <item component="ComponentInfo{com.securefilemanager.app/com.securefilemanager.app.activities.MainActivity}" drawable="ic_s60_folder_secure"/>
+
+    <!-- Amazon -->
+    <item component="ComponentInfo{com.amazon.mShop.android.shopping.adobo/com.amazon.mShop.home.HomeActivity}" drawable="ic_s60_amazon_shopping"/>
+    <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_s60_amazon_shopping"/>
+    <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_amazon_shopping"/>
+    <item component="ComponentInfo{in.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_s60_amazon_shopping"/>
+    <item component="ComponentInfo{in.amazon.mShop.android.shopping/com.amazon.twa.CustomTWALauncherActivity}" drawable="ic_s60_amazon_shopping"/>
+
+    <!-- Flipkart -->
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.BBDIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.ChristmasIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.DiwaliIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.Flipkart}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.GoatSaleIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.GoldIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.GrwmSaleIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.IDIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.IdSaleIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.NewYearIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.SASALELEIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.SilverIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.SplashActivity}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.VDIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.VIPIconAlias}" drawable="ic_s60_flipkart"/>
+    <item component="ComponentInfo{com.flipkart.android/com.flipkart.android.ValentineIconAlias}" drawable="ic_s60_flipkart"/>
+
+    <!-- Shein -->
+    <item component="ComponentInfo{com.zzkko/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_shein"/>
+    <item component="ComponentInfo{com.zzkko/com.shein.user_service.welcome.WelcomeActivity}" drawable="ic_s60_shein"/>
+    <item component="ComponentInfo{com.zzkko/com.shein.welcome.WelcomeActivity}" drawable="ic_s60_shein"/>
+    <item component="ComponentInfo{com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity}" drawable="ic_s60_shein"/>
+    <item component="ComponentInfo{com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity}" drawable="ic_s60_shein"/>
+
+    <!-- Meesho -->
+    <item component="ComponentInfo{com.meesho.supply/com.meesho.supply.default}" drawable="ic_s60_meesho"/>
+    <item component="ComponentInfo{com.meesho.supply/com.meesho.supply.main.MainActivity}" drawable="ic_s60_meesho"/>
+    <item component="ComponentInfo{com.meesho.supply/com.meesho.supply.sale01Sept24}" drawable="ic_s60_meesho"/>
+    <item component="ComponentInfo{com.meesho.supply/com.meesho.supply.saleAug26}" drawable="ic_s60_meesho"/>
+    <item component="ComponentInfo{com.meesho.supply/com.meesho.supply.saleMar25}" drawable="ic_s60_meesho"/>
+    <item component="ComponentInfo{com.meesho.supply/com.meesho.supply.saleOct24}" drawable="ic_s60_meesho"/>
+    <item component="ComponentInfo{com.meesho.supply/com.meesho.supply.saleSept25}" drawable="ic_s60_meesho"/>
+
+    <!-- Myntra -->
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.SplashActivity}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.FwdShortcutActivity}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.LoginRegisterActivity}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.BFF_PRIMARY}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.DIWALI_PRIMARY}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.EORS_DEC_WINTER}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.EORS_JUNE_2026}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.EORS_JUNE_PRIMARY}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.EORS_PRIMARY}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.MBB_PRIMARY}" drawable="ic_s60_myntra"/>
+    <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity}" drawable="ic_s60_myntra"/>
+
+    <!-- Phone Pe -->
+    <item component="ComponentInfo{com.phonepe.app/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_phonepe"/>
+    <item component="ComponentInfo{com.phonepe.app/com.phonepe.app.launch.core.main.ui.MainActivity}" drawable="ic_s60_phonepe"/>
+    <item component="ComponentInfo{com.phonepe.app/com.phonepe.app.ui.activity.Navigator_MainActivitycom.phonepe.app}" drawable="ic_s60_phonepe"/>
+    <item component="ComponentInfo{com.phonepe.app/com.phonepe.app.ui.activity.Navigator_MainActivity}" drawable="ic_s60_phonepe"/>
+    <item component="ComponentInfo{com.phonepe.app/com.phonepe.app.v4.nativeapps.splash.Navigator_SplashActivity}" drawable="ic_s60_phonepe"/>
+    <item component="ComponentInfo{com.phonepe.spoof/com.phonepe.spoof.MainActivity}" drawable="ic_s60_phonepe"/>
+    <item component="ComponentInfo{com.phonepe.spoozz/com.phonepe.spoozz.SplashActivity}" drawable="ic_s60_phonepe"/>
+
+    <!-- Cred -->
+    <item component="ComponentInfo{com.dreamplug.androidapp/com.dreamplug.androidapp.CredFlutterActivity}" drawable="ic_s60_cred"/>
+    <item component="ComponentInfo{com.dreamplug.androidapp/com.dreamplug.androidapp.SplashActivity}" drawable="ic_s60_cred"/>
+
+    <!-- Paytm -->
+    <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.AJRJarvisSplash}" drawable="ic_s60_paytm"/>
+    <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.PaytmActivity}" drawable="ic_s60_paytm"/>
+    <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.SplashActivity}" drawable="ic_s60_paytm"/>
+    <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.alias_icon_stage2}" drawable="ic_s60_paytm"/>
+    <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.alias_icon_stage3}" drawable="ic_s60_paytm"/>
+    <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.app.LauncherActivity}" drawable="ic_s60_paytm"/>
+    <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.landingpage.activity.AJRMainActivity}" drawable="ic_s60_paytm"/>
+
+    <!-- Cheq -->
+    <item component="ComponentInfo{com.cheq.retail/com.cheq.retail.ui.splash.SplashActivity}" drawable="ic_s60_cheq"/>
+
+    <!-- Jupiter -->
+    <item component="ComponentInfo{money.jupiter/com.zoontek.rnbootsplash.RNBootSplashActivity}" drawable="ic_s60_jupiter"/>
+    <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityChristmas}" drawable="ic_s60_jupiter"/>
+    <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityDefault}" drawable="ic_s60_jupiter"/>
+    <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityNewYear}" drawable="ic_s60_jupiter"/>
+    <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityPro}" drawable="ic_s60_jupiter"/>
+    <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivitySalary}" drawable="ic_s60_jupiter"/>
+    <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityWorldCup}" drawable="ic_s60_jupiter"/>
+    <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivity}" drawable="ic_s60_jupiter"/>
+
+    <!-- Where is my train -->
+    <item component="ComponentInfo{com.whereismytrain.android/com.whereismytrain.view.activities.MainPagerActivity}" drawable="ic_s60_where_is_my_train"/>
+
+    <!-- Railone -->
+    <item component="ComponentInfo{org.cris.aikyam/com.example.aikyam.MainActivity}" drawable="ic_s60_railone"/>
+
+    <!-- Metro -->
+    <item component="ComponentInfo{org.cris.kmmts/org.cris.kmmts.activity.SplashScreen}" drawable="ic_s60_aamar_kolkata_metro"/>
+
+    <!-- Teams -->
+    <item component="ComponentInfo{com.microsoft.teams/com.google.android.archive.ReactivateActivity}" drawable="ic_s60_microsoft_teams"/>
+    <item component="ComponentInfo{com.microsoft.teams/com.microsoft.skype.teams.Launcher}" drawable="ic_s60_microsoft_teams"/>
+
+    <!-- MS Word -->
+    <item component="ComponentInfo{com.microsoft.office.word/com.microsoft.office.apphost.LaunchActivity}" drawable="ic_s60_microsoft_word"/>
+    <item component="ComponentInfo{com.microsoft.office.word/com.microsoft.office.word.WordActivity}" drawable="ic_s60_microsoft_word"/>
+
+    <!-- MS Excel -->
+    <item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity}" drawable="ic_s60_microsoft_excel"/>
+    <item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity}" drawable="ic_s60_microsoft_excel"/>
+
+    <!-- MS PowerPoint -->
+    <item component="ComponentInfo{com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity}" drawable="ic_s60_microsoft_powerpoint"/>
+    <item component="ComponentInfo{com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity}" drawable="ic_s60_microsoft_powerpoint"/>
+
+    <!-- Onedrive -->
+    <item component="ComponentInfo{com.microsoft.office.skydrive/com.microsoft.skydrive.MainActivity}" drawable="ic_s60_microsoft_onedrive"/>
+    <item component="ComponentInfo{com.microsoft.skydrive/com.microsoft.skydrive.MainActivity}" drawable="ic_s60_microsoft_onedrive"/>
+    <item component="ComponentInfo{com.microsoft.skydrive/com.microsoft.skydrive.photos.PhotosLauncherActivity}" drawable="ic_s60_microsoft_onedrive"/>
+
+
+    <!-- Telegram -->
+    <item component="ComponentInfo{org.telegram.messenger/org.telegram.messenger.DefaultIcon}" drawable="ic_s60_telegram"/>
+    <item component="ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}" drawable="ic_s60_telegram"/>
+
+    <!-- Whatsapp -->
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="ic_s60_whatsapp"/>
+
+
+</resources>

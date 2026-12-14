@@ -1,0 +1,88 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="44"
+    android:viewportHeight="44">
+  <path
+      android:pathData="M12,6.2H34.4C36.6,6.2 38.4,8 38.4,10.2V24.2C38.4,26.4 36.6,28.2 34.4,28.2H21L15,33.8V28.2H12C9.8,28.2 8,26.4 8,24.2V10.2C8,8 9.8,6.2 12,6.2Z"
+      android:strokeAlpha="0.2"
+      android:fillColor="#000000"
+      android:fillAlpha="0.2"/>
+  <path
+      android:pathData="M9.6,11.4H30.4C32.8,11.4 34.6,13.2 34.6,15.6V29.6C34.6,32 32.8,33.8 30.4,33.8H15.2L9.4,38.6V33.8C7.2,33.5 5.4,31.8 5.4,29.6V15.6C5.4,13.2 7.2,11.4 9.6,11.4Z"
+      android:strokeAlpha="0.2"
+      android:fillColor="#000000"
+      android:fillAlpha="0.2"/>
+  <path
+      android:pathData="M12.4,6.8H34C35.88,6.8 37.4,8.32 37.4,10.2V23.8C37.4,25.68 35.88,27.2 34,27.2H21.2L16.2,32V27.2H12.4C10.52,27.2 9,25.68 9,23.8V10.2C9,8.32 10.52,6.8 12.4,6.8Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="24"
+          android:startY="6"
+          android:endX="24"
+          android:endY="30"
+          android:type="linear">
+        <item android:offset="0" android:color="#FFA6F0FF"/>
+        <item android:offset="1" android:color="#FF2B8FE0"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+  <path
+      android:pathData="M12.4,7.5H34C35.5,7.5 36.6,8.5 36.7,9.8V9C36.6,7.7 35.5,6.8 34,6.8H12.4C10.9,6.8 9.7,7.7 9.6,9V9.8C9.7,8.5 10.9,7.5 12.4,7.5Z"
+      android:fillColor="#FFFFFF"
+      android:fillAlpha="0.45"/>
+  <path
+      android:pathData="M9,12H30C32,12 33.6,13.6 33.6,15.6V27.2H12.4C10.5,27.2 9,25.7 9,23.8Z"
+      android:fillColor="#000000"
+      android:fillAlpha="0.22"/>
+  <path
+      android:pathData="M6.2,26.8H33.8V29.6C33.8,31.8 32,33.6 29.8,33.6H15L10.2,38V33.6H9.6C7.7,33.6 6.2,32.1 6.2,30.2Z"
+      android:fillColor="#000000"
+      android:fillAlpha="0.46"/>
+  <path
+      android:pathData="M10,12.2H29.8C32,12.2 33.8,14 33.8,16.2V28.8C33.8,31 32,32.8 29.8,32.8H15L10.2,37.4V32.8H10C7.8,32.8 6,31 6,28.8V16.2C6,14 7.8,12.2 10,12.2Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="22"
+          android:startY="6"
+          android:endX="22"
+          android:endY="37"
+          android:type="linear">
+        <item android:offset="0" android:color="#FF76E3FF"/>
+        <item android:offset="0.45" android:color="#FF27A7E7"/>
+        <item android:offset="1" android:color="#FF0B5CA8"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+  <path
+      android:pathData="M10,12.9H29.8C31.6,12.9 32.9,14.1 33.1,15.6V14.8C32.9,13.3 31.6,12.2 29.8,12.2H10C8.2,12.2 6.8,13.3 6.7,14.8V15.6C6.8,14.1 8.2,12.9 10,12.9Z"
+      android:fillColor="#FFFFFF"
+      android:fillAlpha="0.42"/>
+  <path
+      android:pathData="M10,12.2H29.8C31.5,12.2 33,13.3 33.5,14.9L6,24.8V16.2C6,14 7.8,12.2 10,12.2Z"
+      android:fillColor="#FFFFFF"
+      android:fillAlpha="0.16"/>
+  <path
+      android:pathData="M27.6,17.1L11.4,23.4C10.6,23.7 10.6,24.7 11.4,25L15.5,26.3L24.6,20.3L17.6,27.1L23.5,31.1C24.2,31.6 25.1,31.2 25.3,30.3L28.7,18.2C28.9,17.4 28.2,16.9 27.6,17.1Z"
+      android:fillColor="#052C5C"
+      android:fillAlpha="0.38"/>
+  <path
+      android:pathData="M27.6,16.4L11.4,22.7C10.6,23 10.6,24 11.4,24.3L15.5,25.6L24.6,19.6L17.6,26.4L23.5,30.4C24.2,30.9 25.1,30.5 25.3,29.6L28.7,17.5C28.9,16.7 28.2,16.2 27.6,16.4Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="22"
+          android:startY="12"
+          android:endX="22"
+          android:endY="31"
+          android:type="linear">
+        <item android:offset="0" android:color="#FFFFFFFF"/>
+        <item android:offset="0.42" android:color="#FFEEF2FA"/>
+        <item android:offset="1" android:color="#FFB0BAD1"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+  <path
+      android:pathData="M24.6,19.6L15.5,25.6L16.8,29.2C17,29.7 17.5,29.8 17.9,29.4L19.8,27.9L17.6,26.4Z"
+      android:fillColor="#8B99B8"/>
+</vector>
